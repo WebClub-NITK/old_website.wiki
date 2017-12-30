@@ -1,25 +1,35 @@
 # WebClub Enthusiasts' Club, NITK Surathkal Website
 
-This wiki is to document the requirements and features of the Web Enthuiasts Club Website.
+This wiki is to document the requirements and features of the Web Enthusiasts Club Website.
 
-## Page Layout
-* [Index](Pages/Index.md)
-* [Events](Pages/Events.md)
-* [Projects](Pages/Projects.md)
-* [Team](Pages/Team.md)
+# Index
 
-## Mentors
+## Pages
+    * [Index](Pages/Index.md)
+    * [Events](Pages/Events.md)
+    * [Projects](Pages/Projects.md)
+    * [Team](Pages/Team.md)
+
+## Includes
+    * [Header](Includes/Header.md)
+    * [Footer](Includes/Footer.md)
+
+## Data 
+    * [Events](Data/events.json.md)
+    * [Team](Data/team.json.md)
+
+# Mentors
 * Hrishi Hiraskar - Webmaster
-* Mohit Reddy
-* Vilas M
-* Sagar B.
-* Salman Shah
+* Mohit Reddy - Convenor
+* Vilas M - Treasurer
+* Sagar B. 
+* Salman Shah - Ordinary Executive Member(:p) 
 
-## Team
-* Omkar
+# Team
 * Moksh Jain
 * Utkarsh Patil
 * Mishal Shah
 * Praveen Gupta
+* Omkar
 * Bhavya
 * Suhas
