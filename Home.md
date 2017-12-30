@@ -5,18 +5,18 @@ This wiki is to document the requirements and features of the Web Enthusiasts Cl
 # Index
 
 ## Pages
-    * [Index](Pages/Index.md)
-    * [Events](Pages/Events.md)
-    * [Projects](Pages/Projects.md)
-    * [Team](Pages/Team.md)
+* [Index](Pages/Index.md)
+* [Events](Pages/Events.md)
+* [Projects](Pages/Projects.md)
+* [Team](Pages/Team.md)
 
 ## Includes
-    * [Header](Includes/Header.md)
-    * [Footer](Includes/Footer.md)
+* [Header](Includes/Header.md)
+* [Footer](Includes/Footer.md)
 
 ## Data 
-    * [Events](Data/events.json.md)
-    * [Team](Data/team.json.md)
+* [Events](Data/events.json.md)
+* [Team](Data/team.json.md)
 
 # Mentors
 * Hrishi Hiraskar - Webmaster
