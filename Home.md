@@ -6,8 +6,10 @@ This wiki is to document the requirements and features of the Web Enthusiasts Cl
 
 ## Pages
 * [Index](Pages/Index.md)
-* [Events](Pages/Events.md)
+* [Upcoming Events] (Pages/UpcomingEvents.md)
+* [Previous/Archived Events] (Pages/Events.md)
 * [Projects](Pages/Projects.md)
+* [Competitive Programming Contests] (Pages/Contests.md)
 * [Team](Pages/Team.md)
 
 ## Includes
