@@ -20,10 +20,10 @@ This wiki is to document the requirements and features of the Web Enthusiasts Cl
 
 # Mentors
 * Hrishi Hiraskar - Webmaster
-* Mohit Reddy - Convenor
+* Mohit Reddy - Convener
 * Vilas M - Treasurer
 * Sagar B. 
-* Salman Shah - Ordinary Executive Member(:p) 
+* Salman Shah 
 
 # Team
 * Moksh Jain
