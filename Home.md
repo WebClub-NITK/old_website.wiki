@@ -19,3 +19,8 @@ This wiki is to document the requirements and features of the Web Enthusiasts Cl
 ## Data
 * [Events](wiki/events.json)
 * [Team](wiki/team.json)
+
+# Previous versions of the website
+Detailed descriptions as to the shortcomings of the previous website are given in the version description!
+
+* [Version 1.0](https://github.com/WebClub-NITK/WebClub-NITK.github.io/tree/1.0)
