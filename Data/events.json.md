@@ -5,5 +5,10 @@
 
 
 ## Attributes in events.json
-* Name 
-* Email Address
+* Name - string
+* Start Date - datetime
+* End Date - datetime
+* Venue - string
+* Speaker(s) - array of strings
+* Short description about the event - array of strings 
+* Requirements (optional) - array of strings

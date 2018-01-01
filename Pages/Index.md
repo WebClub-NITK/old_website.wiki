@@ -6,6 +6,15 @@
 ## Upcoming Events Div
 * In case there is an event in the coming future, display event information here. Check using Javascript and load an 'events.json' file to check for the same.
 
+**Details of the upcoming events. Should include the following:**
+
+* Name
+* Date
+* Venue
+* Speaker(s)
+* Short description about the event
+* Requirements (optional)
+
 ## About Web Club
 * The previous description should do. Probably add/modify previous content if needed! Give information about SIGwise which was started in the year 2017.
 

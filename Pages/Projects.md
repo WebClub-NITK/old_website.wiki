@@ -17,3 +17,4 @@ Types of Projects
 ## List of projects
 * Have a list of current running projects and past projects undertaken
 * Preferably have a card view for each project, with image, title, description, github link. (projects.json)
+* A `Learn More` option should open up a modal which will allow for further details about the project.

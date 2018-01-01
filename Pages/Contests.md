@@ -1,4 +1,5 @@
-**OPC Contests**
+# OPC Contests
+
 * Ongoing contests
 * Archived contests
 

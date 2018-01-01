@@ -1,8 +1,8 @@
 # Pages in the website
 
-* [Index](wiki/Index.md)
-* [Projects](wiki/Projects.md)
-* [Upcoming Events](wiki/UpcomingEvents.md)
-* [Previous/Archived Events](wiki/Events.md)
-* [Competitive Programming Contests](wiki/Contests.md)
-* [Team](wiki/Team.md)
+* [Index](wiki/Index)
+* [Upcoming Events](wiki/UpcomingEvents)
+* [Previous/Archived Events](wiki/Events)
+* [Projects](wiki/Projects)
+* [Competitive Programming Contests](wiki/Contests)
+* [Team](wiki/Team)
