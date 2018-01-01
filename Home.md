@@ -5,20 +5,20 @@ This wiki is to document the requirements and features of the Web Enthusiasts Cl
 # Index
 
 ## Pages
-* [Index](Pages/Index.md)
-* [Upcoming Events](Pages/UpcomingEvents.md)
-* [Previous/Archived Events](Pages/Events.md)
-* [Projects](Pages/Projects.md)
-* [Competitive Programming Contests](Pages/Contests.md)
-* [Team](Pages/Team.md)
+* [Index](wiki/Index.md)
+* [Upcoming Events](wiki/UpcomingEvents.md)
+* [Previous/Archived Events](wiki/Events.md)
+* [Projects](wiki/Projects.md)
+* [Competitive Programming Contests](wiki/Contests.md)
+* [Team](wiki/Team.md)
 
 ## Includes
-* [Header](Includes/Header.md)
-* [Footer](Includes/Footer.md)
+* [Header](wiki/Header.md)
+* [Footer](wiki/Footer.md)
 
-## Data 
-* [Events](Data/events.json.md)
-* [Team](Data/team.json.md)
+## Data
+* [Events](wiki/events.json.md)
+* [Team](wiki/team.json.md)
 
 # Mentors
 * Hrishi Hiraskar - Webmaster
