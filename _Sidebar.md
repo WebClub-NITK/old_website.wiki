@@ -1,8 +1,10 @@
-# Pages in the website
-
+## Pages
 * [Index](wiki/Index)
-* [Upcoming Events](wiki/UpcomingEvents)
-* [Previous/Archived Events](wiki/Events)
+* [Events](wiki/Events)
 * [Projects](wiki/Projects)
 * [Competitive Programming Contests](wiki/Contests)
 * [Team](wiki/Team)
+
+## Includes
+* [Header](wiki/Header)
+* [Footer](wiki/Footer)

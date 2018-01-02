@@ -1,8 +1,9 @@
 # OPC Contests
 
+Make sure that there are different tabs on archived and ongoing/future contests. Check Javascript in this case.
+
 ## Variables
-* ongoing_contests
-* archived_contests
+* contests
 
 ### Attributes
 * links - array of strings
