@@ -8,3 +8,4 @@
 ## Includes
 * [Header](wiki/Header)
 * [Footer](wiki/Footer)
++ [Colors](wiki/Colors)
